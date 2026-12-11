@@ -1,0 +1,29 @@
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Debugging files
+debug_matplotlib.py
+debug_graph.png
+plot.png
+
+# Trained model (large file)
+best_house_price_model.pkl
